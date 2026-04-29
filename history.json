@@ -1,0 +1,38 @@
+[
+  {
+    "password": "YoKB0ihwl7YJ",
+    "length": 12,
+    "types": "цифры, буквы",
+    "date": "2026-04-29 08:31:56"
+  },
+  {
+    "password": "aM:lQcqao7yF",
+    "length": 12,
+    "types": "цифры, буквы, спецсимволы",
+    "date": "2026-04-29 08:31:59"
+  },
+  {
+    "password": "BpBtED-@O59kj?s9#q#5L!x",
+    "length": 23,
+    "types": "цифры, буквы, спецсимволы",
+    "date": "2026-04-29 08:32:02"
+  },
+  {
+    "password": ":%{Gc=v4,E/dr[g=I}=-#/nRG1=%ur3_0M}WI$R2f8^p?q=}u7+ey3LYEeIY{0z&",
+    "length": 64,
+    "types": "цифры, буквы, спецсимволы",
+    "date": "2026-04-29 08:32:07"
+  },
+  {
+    "password": "6084",
+    "length": 4,
+    "types": "цифры",
+    "date": "2026-04-29 08:32:17"
+  },
+  {
+    "password": "04575",
+    "length": 5,
+    "types": "цифры",
+    "date": "2026-04-29 08:32:21"
+  }
+]
